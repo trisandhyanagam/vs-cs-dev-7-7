@@ -3,5 +3,5 @@ Please always provide the [GitHub issue(s)](../issues) your PR is for, as well a
 Fix #<gh-issue-id>
 
 Test URLs:
-- Before: https://main--{repo}--{owner}.aem.live/
-- After: https://<branch>--{repo}--{owner}.aem.live/
+- Before: https://main--vs-cs-dev-7-7--trisandhyanagam.aem.live/
+- After: https://<branch>--vs-cs-dev-7-7--trisandhyanagam.aem.live/
